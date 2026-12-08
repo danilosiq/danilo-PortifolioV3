@@ -66,6 +66,12 @@ export const ptBR = {
     period: "Período:",
     button_text: "Ver demo",
 
+    ciee: {
+      title: "CIEE/PR - Desenvolvedor de Sistemas",
+      subtitle_content: "Curitiba, PR - CLT",
+      period: "Dez 2026 - atualmente",
+    },
+
     exban: {
       title: "Exban - Desenvolvedor Full Stack",
       subtitle_content: "Curitiba, PR - CLT",

@@ -68,6 +68,12 @@ export const en = {
     period: "Period:",
     button_text: "View Demo",
 
+    ciee: {
+      title: "CIEE/PR - Systems Developer",
+      subtitle_content: "Curitiba, Brazil - CLT employment",
+      period: "Dec 2026 - Present",
+    },
+
     exban: {
       title: "Exban - Full Stack Developer",
       subtitle_content: "Curitiba, Brazil - CLT employment",

@@ -1,8 +1,8 @@
 # Currículos do portfólio
 
 Edite `content.json` para atualizar os três idiomas. O conteúdo mantém as informações
-confirmadas: Exban de fevereiro de 2026 até o presente; Ibolt de maio de 2025 até
-janeiro de 2026; graduação em andamento e inglês B1. A contribuição em mensageria
+confirmadas sobre experiências, graduação e idiomas. Uma experiência pode ter
+a lista de atividades vazia se ainda não houver detalhes para publicar. A contribuição em mensageria
 abrange fluxos de usuário, visão de produto e design, sem atribuir decisões de
 infraestrutura nem métricas não comprovadas.
 

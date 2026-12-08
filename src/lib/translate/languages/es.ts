@@ -37,6 +37,12 @@ export const es: typeof en = {
   experience: {
     title: "Experiencia", subtitle: "Ubicación y tipo de contratación:",
     period: "Periodo:", button_text: "Ver demo",
+    ciee: {
+      title: "CIEE/PR - Desarrollador de Sistemas",
+      subtitle_content: "Curitiba, Brasil - Contrato laboral CLT",
+      period: "Dic 2026 - actualidad",
+    },
+
     exban: {
       title: "Exban - Desarrollador Full Stack",
       subtitle_content: "Curitiba, Brasil - Contrato laboral CLT",

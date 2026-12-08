@@ -27,6 +27,12 @@
     "experienceHeading": "EXPERIÊNCIA PROFISSIONAL",
     "jobs": [
       {
+        "company": "CIEE/PR",
+        "role": "Desenvolvedor de Sistemas",
+        "details": "Curitiba, PR | dez 2026 - atual",
+        "bullets": []
+      },
+      {
         "company": "Exban",
         "role": "Desenvolvedor Full Stack | CLT",
         "details": "Curitiba, PR | fev 2026 - atual",
@@ -96,6 +102,12 @@
     "experienceHeading": "EXPERIENCIA PROFESIONAL",
     "jobs": [
       {
+        "company": "CIEE/PR",
+        "role": "Desarrollador de Sistemas",
+        "details": "Curitiba, Brasil | dic 2026 - actualidad",
+        "bullets": []
+      },
+      {
         "company": "Exban",
         "role": "Desarrollador Full Stack | Contrato laboral CLT (Brasil)",
         "details": "Curitiba, Brasil | feb 2026 - actualidad",
@@ -164,6 +176,12 @@
     ],
     "experienceHeading": "PROFESSIONAL EXPERIENCE",
     "jobs": [
+      {
+        "company": "CIEE/PR",
+        "role": "Systems Developer",
+        "details": "Curitiba, Brazil | Dec 2026 - Present",
+        "bullets": []
+      },
       {
         "company": "Exban",
         "role": "Full Stack Developer | CLT employment (Brazil)",
