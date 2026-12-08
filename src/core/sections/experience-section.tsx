@@ -3,6 +3,7 @@ import { Column } from "../components/layout";
 import Image from "next/image";
 import CartorioImg from "@/core/assets/cartorio.jpg";
 import IboltImg from "@/core/assets/ibolt.jpg";
+import CieeImg from "@/core/assets/ciee-pr.jpg";
 import ExbanImg from "@/core/assets/exban.png";
 import { useTranslation } from "react-i18next";
 
@@ -36,7 +37,7 @@ export function ExperienceSection() {
                     fill
                     sizes="(max-width: 768px) 100vw, 500px"
                     className="object-cover rounded-sm"
-                    style={{ objectPosition: data.key === "exban" ? "center 30%" : "center" }}
+                    style={{ objectPosition: data.key === "ciee" ? "center top" : data.key === "exban" ? "center 30%" : "center" }}
                   />
                 </div>
               )}
@@ -78,6 +79,7 @@ export function ExperienceSection() {
 const experienceList = [
   {
     key: "ciee",
+    image: CieeImg,
     hasDescription: false,
   },
   {
