@@ -92,11 +92,6 @@ const experienceList = [
   },
 
   {
-    key: "bookwise",
-    demo: "https://book-wise-coral-kappa.vercel.app/",
-    video: "/videos/bookWise-video.mp4",
-  },
-  {
     key: "nau",
     demo: "https://www.naudelivery.com.br/",
     video: "/videos/nau-video.mp4",
