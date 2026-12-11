@@ -28,7 +28,7 @@ STYLES = {
     "name": ParagraphStyle("name", fontName="ResumeBold", fontSize=21, leading=25, spaceAfter=3),
     "role": ParagraphStyle("role", fontName="ResumeBold", fontSize=11, leading=14, spaceAfter=4),
     "contact": ParagraphStyle("contact", fontName="ResumeRegular", fontSize=9, leading=12, spaceAfter=1),
-    "section": ParagraphStyle("section", fontName="ResumeBold", fontSize=10, leading=13, spaceBefore=8, spaceAfter=4, textColor=colors.HexColor("#153e36")),
+    "section": ParagraphStyle("section", fontName="ResumeBold", fontSize=10, leading=13, spaceBefore=6, spaceAfter=3, textColor=colors.HexColor("#153e36")),
     "body": ParagraphStyle("body", fontName="ResumeRegular", fontSize=9.5, leading=12.4, spaceAfter=3, alignment=TA_LEFT),
     "job": ParagraphStyle("job", fontName="ResumeBold", fontSize=10, leading=13, spaceAfter=1),
     "meta": ParagraphStyle("meta", fontName="ResumeRegular", fontSize=9, leading=11.5, textColor=colors.HexColor("#333333"), spaceAfter=3),
@@ -52,13 +52,14 @@ def generate(locale, data):
         story.append(Paragraph(f"<b>{escape(label)}:</b> {escape(value)}", STYLES["body"]))
     story.append(paragraph(data["experienceHeading"], "section"))
     for job in data["jobs"]:
-        story.append(KeepTogether([
+        heading = [
             paragraph(f'{job["company"]} | {job["role"]}', "job"),
             paragraph(job["details"], "meta"),
-            paragraph("- " + job["bullets"][0], "bullet"),
-        ]))
-        story.extend(paragraph("- " + text, "bullet") for text in job["bullets"][1:])
-        story.append(Spacer(1, 4))
+        ]
+        bullets = [paragraph("- " + text, "bullet") for text in job["bullets"]]
+        story.append(KeepTogether(heading + bullets[:1]))
+        story.extend(bullets[1:])
+        story.append(Spacer(1, 3))
     story.extend([
         paragraph(data["educationHeading"], "section"),
         paragraph(data["education"]), paragraph(data["educationDetails"], "meta"),
@@ -66,13 +67,16 @@ def generate(locale, data):
     ])
     story.extend(paragraph("- " + text, "bullet") for text in data["certifications"])
     story.extend([paragraph(data["languagesHeading"], "section"), paragraph(data["languages"])])
-    doc = SimpleDocTemplate(str(output), pagesize=A4, leftMargin=38, rightMargin=38, topMargin=30, bottomMargin=28,
+    doc = SimpleDocTemplate(str(output), pagesize=A4, leftMargin=38, rightMargin=38, topMargin=27, bottomMargin=25,
                            title=f'Danilo Dante Siqueira - {data["role"]}', author="Danilo Dante Siqueira", lang=data["language"])
     doc.build(story)
     reader = PdfReader(output)
     extracted = "\n".join(page.extract_text() for page in reader.pages)
     assert len(reader.pages) == 1, f"{locale}: expected one page, got {len(reader.pages)}"
-    assert all(s in extracted for s in ["Exban", "Jira", "WebSocket", "B1", data["educationHeading"]])
+    assert all(s in extracted for s in ["Jira", "WebSocket", "B1", data["educationHeading"]])
+    for job in data["jobs"]:
+        assert f'{job["company"]} | {job["role"]}' in extracted
+        assert job["details"] in extracted
     assert not any(page.images for page in reader.pages), "Resume must be text, not an image"
     (ROOT / "tmp/pdfs").mkdir(parents=True, exist_ok=True)
     (ROOT / "tmp/pdfs" / f"{locale}.txt").write_text(extracted)
