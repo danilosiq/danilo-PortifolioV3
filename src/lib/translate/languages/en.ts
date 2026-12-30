@@ -72,6 +72,7 @@ export const en = {
       title: "CIEE/PR - Systems Developer",
       subtitle_content: "Curitiba, Brazil - CLT employment",
       period: "Dec 2026 - Present",
+      description: "I am responsible for building a course platform from scratch, working end to end across front-end and back-end development, database, UX/UI, and the design system, integrating with existing CIEE/PR services. I use React, TypeScript, Vite, TanStack, and Axios on the front end, and Express, Prisma, and SQL Server on the back end. I also work with Azure DevOps as part of the development workflow.",
     },
 
     exban: {

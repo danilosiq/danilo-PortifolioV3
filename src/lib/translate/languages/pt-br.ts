@@ -70,6 +70,7 @@ export const ptBR = {
       title: "CIEE/PR - Desenvolvedor de Sistemas",
       subtitle_content: "Curitiba, PR - CLT",
       period: "Dez 2026 - atualmente",
+      description: "Sou responsável pelo desenvolvimento de uma plataforma de cursos do zero, atuando de ponta a ponta no front-end, back-end, banco de dados, UX/UI e design system, em integração com os serviços existentes do CIEE/PR. Utilizo React, TypeScript, Vite, TanStack e Axios no front-end, e Express, Prisma e SQL Server no back-end. Também trabalho com Azure DevOps no fluxo de desenvolvimento.",
     },
 
     exban: {

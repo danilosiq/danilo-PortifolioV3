@@ -41,6 +41,7 @@ export const es: typeof en = {
       title: "CIEE/PR - Desarrollador de Sistemas",
       subtitle_content: "Curitiba, Brasil - Contrato laboral CLT",
       period: "Dic 2026 - actualidad",
+      description: "Soy responsable del desarrollo de una plataforma de cursos desde cero, abarcando el front-end, back-end, la base de datos, UX/UI y el sistema de diseño, en integración con los servicios existentes de CIEE/PR. Utilizo React, TypeScript, Vite, TanStack y Axios en el front-end, y Express, Prisma y SQL Server en el back-end. También trabajo con Azure DevOps como parte del flujo de desarrollo.",
     },
 
     exban: {

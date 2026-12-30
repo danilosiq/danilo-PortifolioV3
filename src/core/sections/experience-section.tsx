@@ -80,7 +80,7 @@ const experienceList = [
   {
     key: "ciee",
     image: CieeImg,
-    hasDescription: false,
+    hasDescription: true,
   },
   {
     key: "exban",
